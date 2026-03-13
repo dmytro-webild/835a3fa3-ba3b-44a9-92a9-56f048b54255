@@ -48,7 +48,7 @@ export default function Page() {
           description="DevOps Engineer | Cloud Automation Specialist. Building scalable infrastructure, automated pipelines, and resilient cloud systems that power modern applications."
           tag="DevOps Control Center"
           tagIcon={Zap}
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AsYlssVELw7D97dcMAyvKBPfBi/a-dynamic-devops-control-center-dashboar-1773383127704-84e13961.png"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AsYlssVELw7D97dcMAyvKBPfBi/a-dynamic-devops-control-center-dashboar-1773383127704-84e13961.png?_wi=1"
           imageAlt="DevOps control center dashboard with live infrastructure monitoring"
           showBlur={true}
           showDimOverlay={false}
@@ -76,18 +76,18 @@ export default function Page() {
             },
             {
               id: 2,
-              title: "CI/CD Automation",              description: "Architecting complete CI/CD pipelines using GitHub Actions, Docker multi-stage builds, container registries, and zero-downtime deployments.",              phoneOne: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AsYlssVELw7D97dcMAyvKBPfBi/a-ci-cd-pipeline-flow-diagram-showing-gi-1773383126736-6d0a68ea.png" },
-              phoneTwo: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AsYlssVELw7D97dcMAyvKBPfBi/a-complete-ci-cd-automation-system-diagr-1773383127683-8487fcec.png" }
+              title: "CI/CD Automation",              description: "Architecting complete CI/CD pipelines using GitHub Actions, Docker multi-stage builds, container registries, and zero-downtime deployments.",              phoneOne: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AsYlssVELw7D97dcMAyvKBPfBi/a-ci-cd-pipeline-flow-diagram-showing-gi-1773383126736-6d0a68ea.png?_wi=1" },
+              phoneTwo: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AsYlssVELw7D97dcMAyvKBPfBi/a-complete-ci-cd-automation-system-diagr-1773383127683-8487fcec.png?_wi=1" }
             },
             {
               id: 3,
-              title: "Infrastructure as Code",              description: "Building multi-cloud infrastructure with Terraform, managing AWS and OCI resources, VPN configurations, and infrastructure versioning with Git.",              phoneOne: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AsYlssVELw7D97dcMAyvKBPfBi/a-terraform-infrastructure-as-code-visua-1773383128091-2911d2d6.png" },
-              phoneTwo: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AsYlssVELw7D97dcMAyvKBPfBi/a-production-kubernetes-cluster-architec-1773383127641-39bfe185.png" }
+              title: "Infrastructure as Code",              description: "Building multi-cloud infrastructure with Terraform, managing AWS and OCI resources, VPN configurations, and infrastructure versioning with Git.",              phoneOne: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AsYlssVELw7D97dcMAyvKBPfBi/a-terraform-infrastructure-as-code-visua-1773383128091-2911d2d6.png?_wi=1" },
+              phoneTwo: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AsYlssVELw7D97dcMAyvKBPfBi/a-production-kubernetes-cluster-architec-1773383127641-39bfe185.png?_wi=1" }
             },
             {
               id: 4,
               title: "Observability & Monitoring",              description: "Implementing comprehensive monitoring stacks with Prometheus, Grafana dashboards, Loki log aggregation, and real-time alerting systems.",              phoneOne: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AsYlssVELw7D97dcMAyvKBPfBi/a-grafana-style-monitoring-dashboard-sho-1773383127137-a688f3a0.png" },
-              phoneTwo: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AsYlssVELw7D97dcMAyvKBPfBi/an-integrated-monitoring-stack-showing-p-1773383127750-63cb22af.png" }
+              phoneTwo: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AsYlssVELw7D97dcMAyvKBPfBi/an-integrated-monitoring-stack-showing-p-1773383127750-63cb22af.png?_wi=1" }
             }
           ]}
         />
@@ -111,13 +111,13 @@ export default function Page() {
           tag="Production Systems"
           products={[
             {
-              id: "1",              name: "Kubernetes Production Cluster",              price: "EKS + Terraform",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AsYlssVELw7D97dcMAyvKBPfBi/a-production-kubernetes-cluster-architec-1773383127641-39bfe185.png",              imageAlt: "Kubernetes production cluster with EKS, Terraform, Helm, and ArgoCD"
+              id: "1",              name: "Kubernetes Production Cluster",              price: "EKS + Terraform",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AsYlssVELw7D97dcMAyvKBPfBi/a-production-kubernetes-cluster-architec-1773383127641-39bfe185.png?_wi=2",              imageAlt: "Kubernetes production cluster with EKS, Terraform, Helm, and ArgoCD"
             },
             {
-              id: "2",              name: "CI/CD Automation System",              price: "GitHub Actions + Docker",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AsYlssVELw7D97dcMAyvKBPfBi/a-complete-ci-cd-automation-system-diagr-1773383127683-8487fcec.png",              imageAlt: "Complete CI/CD pipeline with GitHub Actions, Docker, and zero-downtime deployment"
+              id: "2",              name: "CI/CD Automation System",              price: "GitHub Actions + Docker",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AsYlssVELw7D97dcMAyvKBPfBi/a-complete-ci-cd-automation-system-diagr-1773383127683-8487fcec.png?_wi=2",              imageAlt: "Complete CI/CD pipeline with GitHub Actions, Docker, and zero-downtime deployment"
             },
             {
-              id: "3",              name: "Monitoring & Observability Stack",              price: "Prometheus + Grafana + Loki",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AsYlssVELw7D97dcMAyvKBPfBi/an-integrated-monitoring-stack-showing-p-1773383127750-63cb22af.png",              imageAlt: "Integrated monitoring stack with Prometheus, Grafana dashboards, and Loki log aggregation"
+              id: "3",              name: "Monitoring & Observability Stack",              price: "Prometheus + Grafana + Loki",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AsYlssVELw7D97dcMAyvKBPfBi/an-integrated-monitoring-stack-showing-p-1773383127750-63cb22af.png?_wi=2",              imageAlt: "Integrated monitoring stack with Prometheus, Grafana dashboards, and Loki log aggregation"
             }
           ]}
           gridVariant="three-columns-all-equal-width"
@@ -147,10 +147,10 @@ export default function Page() {
           tag="Featured Work"
           members={[
             {
-              id: "1",              name: "Multi-Cloud VPN Infrastructure",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AsYlssVELw7D97dcMAyvKBPfBi/a-terraform-infrastructure-as-code-visua-1773383128091-2911d2d6.png"
+              id: "1",              name: "Multi-Cloud VPN Infrastructure",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AsYlssVELw7D97dcMAyvKBPfBi/a-terraform-infrastructure-as-code-visua-1773383128091-2911d2d6.png?_wi=2"
             },
             {
-              id: "2",              name: "GitOps ArgoCD Deployments",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AsYlssVELw7D97dcMAyvKBPfBi/a-ci-cd-pipeline-flow-diagram-showing-gi-1773383126736-6d0a68ea.png"
+              id: "2",              name: "GitOps ArgoCD Deployments",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AsYlssVELw7D97dcMAyvKBPfBi/a-ci-cd-pipeline-flow-diagram-showing-gi-1773383126736-6d0a68ea.png?_wi=2"
             },
             {
               id: "3",              name: "Cross-Cloud Automation",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AsYlssVELw7D97dcMAyvKBPfBi/a-devops-technology-stack-diagram-showin-1773383127432-c2fe0367.png"
@@ -193,7 +193,7 @@ export default function Page() {
 
       <div id="footer" data-section="footer">
         <FooterMedia
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AsYlssVELw7D97dcMAyvKBPfBi/a-dynamic-devops-control-center-dashboar-1773383127704-84e13961.png"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AsYlssVELw7D97dcMAyvKBPfBi/a-dynamic-devops-control-center-dashboar-1773383127704-84e13961.png?_wi=2"
           imageAlt="DevOps infrastructure control center"
           columns={[
             {
